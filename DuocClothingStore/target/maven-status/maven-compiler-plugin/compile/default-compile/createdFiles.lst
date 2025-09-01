@@ -1,0 +1,4 @@
+model\AddProductCommand.class
+model\PercentageDiscountDecorator.class
+model\ProductDiscountDecorator.class
+model\IDiscountable.class
